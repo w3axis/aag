@@ -38,5 +38,4 @@ function aag_add_settings_link($links) {
 }
 
 // Initialize plugin
-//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
 new AAG_Content_Summarizer();
