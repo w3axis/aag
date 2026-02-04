@@ -1,0 +1,32 @@
+# Environment & Local setup
+env/
+.vscode/
+.git/
+
+# AI Planning & Task Management
+task.md
+implementation_plan.md
+walkthrough.md
+exclude.txt
+
+# Development & Test Scripts
+setup-env.ps1
+start-server.ps1
+sync-plugin.ps1
+test.php
+router.php
+router_debug.txt
+install_output.txt
+install_check.html
+make-zip.ps1
+
+# Documentation & Marketing
+meta-ads-campaign.md
+product-details.md
+
+# Build Artifacts
+*.zip
+
+# System files
+.DS_Store
+Thumbs.db

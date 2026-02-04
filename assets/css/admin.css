@@ -1,0 +1,17 @@
+.aag-meta-box {
+    padding: 10px 0;
+}
+
+.aag-meta-box label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.generate-summary {
+    cursor: pointer;
+}
+
+.generate-summary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
